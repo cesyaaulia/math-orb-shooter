@@ -4,7 +4,9 @@ Math Orb Shooter adalah game edukasi berbasis **Python dan Pygame** yang menggab
 
 Proyek ini dikembangkan sebagai **Final Project mata kuliah Object-Oriented Programming (OOP)** dan berfokus pada penerapan konsep **Encapsulation, Inheritance, dan Polymorphism** dalam sebuah aplikasi game yang fungsional.
 
-<img width="1202" height="948" alt="image" src="https://github.com/user-attachments/assets/03b9a830-62fa-4d59-9bd9-a31b2a340e62" />
+<div  align="center">
+<img width="1202" height="948" alt="Image" src="https://github.com/user-attachments/assets/058d3914-9d6a-4425-ae58-229c0800c448" />
+</div>
 
 ---
 
